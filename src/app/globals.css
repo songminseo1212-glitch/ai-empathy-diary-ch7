@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/*
+ * 따뜻한 일기장 느낌의 디자인 값.
+ * 색 조합별 명도 대비 계산은 src/styles/README.md 표를 본다.
+ */
+@theme {
+  /* 배경 */
+  --color-paper: #fbf6ec; /* 부드러운 종이색, 기본 배경 */
+  --color-paper-soft: #f3ead9; /* 카드, 영역 구분용 배경 */
+
+  /* 글자 */
+  --color-ink: #4a3327; /* 기본 본문 글자(따뜻한 갈색) */
+  --color-ink-soft: #6b5444; /* 보조 설명 글자 */
+
+  /* 포인트 */
+  --color-accent: #ba6b3d; /* 장식용 포인트색. 큰 글자(18pt 굵게 이상)나 아이콘, 테두리에만 쓴다 */
+  --color-accent-strong: #8c4a24; /* 본문 크기 글자에도 쓸 수 있는 진한 포인트색(링크, 버튼 글자) */
+  --color-accent-foreground: #ffffff; /* 포인트색 배경 위의 글자 */
+
+  /* 테두리(장식용, 글자색이 아니므로 AA 대비 기준 대상이 아님) */
+  --color-border: #e3d4bc;
+
+  /* 위기 안내: 차분하지만 눈에 띄는 색 */
+  --color-crisis-bg: #fbeaea;
+  --color-crisis-text: #8a1f1f;
+  --color-crisis-border: #e2a9a3;
+
+  --font-sans: var(--font-noto-sans-kr);
+  --font-serif: var(--font-gowun-batang);
+
+  /* 카드, 버튼, 입력칸의 모서리 둥글기 */
+  --radius-card: 1.25rem;
+  --radius-control: 0.75rem;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
